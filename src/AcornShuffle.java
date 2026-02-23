@@ -18,9 +18,7 @@ public class AcornShuffle {
             for (int i = 0; i < n; i++) {
                 newId[inverse[i]] = id[i];
             }
-            for (int i = 0; i < n; i++) {
-                id[i] = newId[i];
-            }
+            for (int i = 0; i < n; i++) id[i] = newId[i];
             newId = new int[n];
         }
         for(int i = 0; i < n; i++) {
