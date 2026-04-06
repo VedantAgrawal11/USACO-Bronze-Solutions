@@ -17,7 +17,6 @@ public class Cows {
     }
     public int getAge(){
         return this.age;
-
     }
     public int getId(){
         return this.id;
